@@ -4,15 +4,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Montenegro Stay Calculator — 90/180, and visas for Russians from 1 November 2026</title>
-  <meta name="description" content="How long can you stay in Montenegro? 90 days in any 180 for EU, UK and US passports. Russian citizens need a visa from 1 November 2026. Enter your trips and see the last day you can stay.">
+  <title>Montenegro Stay Calculator — 90/180, and 30 days on a UK, US or Schengen visa</title>
+  <meta name="description" content="How long can you stay in Montenegro? 90 days in any 180 for EU, UK and US passports. Since 1 November 2026 Russian, Belarusian and Turkish citizens need a visa — or may enter for up to 30 days on a valid Schengen, UK, US or Irish visa. Enter your trips and see the last day you can stay.">
   <meta name="apple-itunes-app" content="app-id=6813907705">
   <link rel="canonical" href="https://octoosmo.github.io/presence-pages/montenegro-stay-calculator/">
   <link rel="alternate" hreflang="en" href="https://octoosmo.github.io/presence-pages/montenegro-stay-calculator/">
   <link rel="alternate" hreflang="ru" href="https://octoosmo.github.io/presence-pages/ru/kalkulyator-dnej-chernogoriya/">
   <link rel="alternate" hreflang="x-default" href="https://octoosmo.github.io/presence-pages/montenegro-stay-calculator/">
   <meta property="og:title" content="Montenegro stay calculator">
-  <meta property="og:description" content="How long can you stay in Montenegro? 90 days in any 180 for EU, UK and US passports. Russian citizens need a visa from 1 November 2026. Enter your trips and see the last day you can stay.">
+  <meta property="og:description" content="How long can you stay in Montenegro? 90 days in any 180 for EU, UK and US passports. Since 1 November 2026 Russian, Belarusian and Turkish citizens need a visa — or may enter for up to 30 days on a valid Schengen, UK, US or Irish visa. Enter your trips and see the last day you can stay.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://octoosmo.github.io/presence-pages/montenegro-stay-calculator/">
   <link rel="stylesheet" href="../styles.css">
@@ -39,18 +39,26 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Do Russians still enter without a visa?",
+          "name": "Can Russians enter Montenegro on a British visa?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Montenegro ended visa-free entry for Russian citizens on 31 October 2026; from 1 November a visa is needed. The visa states how many days it allows — choose “My own rule” and enter them."
+            "text": "Yes. Since 1 November 2026 Russians need a visa for Montenegro, but a valid UK, US, Irish or Schengen visa — or a residence permit of one of those countries — lets them in without a Montenegrin one for up to 30 days. The stay may not outlast that visa: if it ends in 11 days, so does the stay. A single-entry Schengen visa that has already been used does not count. Check with the Montenegrin embassy before you go: the rule is new, and lists in circulation differ on Canada, Australia and Japan."
           }
         },
         {
           "@type": "Question",
-          "name": "Does leaving Montenegro reset the 90 days?",
+          "name": "Do Russians still enter without any visa?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. On any day in Montenegro, the 180 days ending that day may hold at most 90 there, however many times you crossed the border."
+            "text": "No. Montenegro ended visa-free entry for Russian, Belarusian and Turkish citizens on 31 October 2026. Without a UK, US, Irish or Schengen visa, a Montenegrin visa is needed; it states how many days it allows — choose “My own rule” and enter them."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does leaving Montenegro reset the days?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The 90 in 180 is not reset: on any day in Montenegro, the 180 days ending that day may hold at most 90 there, however many times you crossed the border. The 30 days on another country's visa are counted from each entry."
           }
         },
         {
@@ -81,7 +89,7 @@
     <header>
       <p class="eyebrow">Montenegro stay calculator</p>
       <h1>How long can you stay in Montenegro?</h1>
-      <p class="lede">Most visa-free passports may spend 90 days in any 180 in Montenegro. Since 1 November 2026 Russian citizens need a visa, and its own limit applies — enter it as your own rule.</p>
+      <p class="lede">Most visa-free passports may spend 90 days in any 180 in Montenegro. Since 1 November 2026 Russian, Belarusian and Turkish citizens need a visa — unless they hold a valid Schengen, UK, US or Irish visa or residence permit, which lets them in for up to 30 days.</p>
     </header>
 
     <section id="calculator" class="calc" data-mode="stay" data-store="montenegro" aria-label="Montenegro stay calculator">
@@ -90,6 +98,7 @@
           <span>Your passport or rule</span>
           <select data-rule>
             <option value="0" data-allowance="90" data-window="180">EU, UK, US and most visa-free passports: 90 days in any 180</option>
+            <option value="1" data-per-entry="30">Russia, Belarus, Turkey on a Schengen, UK, US or Irish visa: 30 days per entry</option>
             <option value="custom">My own rule</option>
           </select>
         </label>
@@ -145,19 +154,23 @@
           <thead><tr><th>Passport</th><th>How long</th></tr></thead>
           <tbody>
             <tr><td>EU, Schengen states, UK, US and most other visa-free passports</td><td>90 days in any 180</td></tr>
-            <tr><td>Russia</td><td>A visa from 1 November 2026: the days and entries printed on it</td></tr>
+            <tr><td>Russia, Belarus, Turkey with a valid Schengen, UK, US or Irish visa or residence permit</td><td>Up to 30 days per entry, and never past the day that visa ends</td></tr>
+            <tr><td>Russia, Belarus, Turkey without one</td><td>A Montenegrin visa since 1 November 2026: the days and entries printed on it</td></tr>
           </tbody>
         </table>
-        <h3>Do Russians still enter without a visa?</h3>
-        <p>No. Montenegro ended visa-free entry for Russian citizens on 31 October 2026; from 1 November a visa is needed. The visa states how many days it allows — choose “My own rule” and enter them.</p>
+        <h3>Can Russians enter Montenegro on a British visa?</h3>
+        <p>Yes. Since 1 November 2026 Russians need a visa for Montenegro, but a valid UK, US, Irish or Schengen visa — or a residence permit of one of those countries — lets them in without a Montenegrin one for up to 30 days. The stay may not outlast that visa: if it ends in 11 days, so does the stay. A single-entry Schengen visa that has already been used does not count. Check with the Montenegrin embassy before you go: the rule is new, and lists in circulation differ on Canada, Australia and Japan.</p>
 
-        <h3>Does leaving Montenegro reset the 90 days?</h3>
-        <p>No. On any day in Montenegro, the 180 days ending that day may hold at most 90 there, however many times you crossed the border.</p>
+        <h3>Do Russians still enter without any visa?</h3>
+        <p>No. Montenegro ended visa-free entry for Russian, Belarusian and Turkish citizens on 31 October 2026. Without a UK, US, Irish or Schengen visa, a Montenegrin visa is needed; it states how many days it allows — choose “My own rule” and enter them.</p>
+
+        <h3>Does leaving Montenegro reset the days?</h3>
+        <p>The 90 in 180 is not reset: on any day in Montenegro, the 180 days ending that day may hold at most 90 there, however many times you crossed the border. The 30 days on another country&#x27;s visa are counted from each entry.</p>
 
         <h3>Do Schengen days count?</h3>
         <p>No. Montenegro is not in the Schengen area and counts its own days.</p>
 
-        <p class="meta">Rules as checked on 5 November 2026. They change — the country&#x27;s foreign ministry or embassy has the final word, and this page is a calculator, not legal advice.</p>
+        <p class="meta">Rules as checked on 29 November 2026. They change — the country&#x27;s foreign ministry or embassy has the final word, and this page is a calculator, not legal advice.</p>
       </article>
     </section>
 

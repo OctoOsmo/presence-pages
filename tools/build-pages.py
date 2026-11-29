@@ -228,33 +228,45 @@ PAGES = [
     {
         "key": "montenegro", "mode": "stay",
         "slug": {"en": "montenegro-stay-calculator/", "ru": "ru/kalkulyator-dnej-chernogoriya/"},
+        # Re-checked after the visa regime changed; the other pages keep CHECKED.
+        "checked": {"en": "29 November 2026", "ru": "29 ноября 2026"},
         "en": {
-            "title": "Montenegro Stay Calculator — 90/180, and visas for Russians from 1 November 2026",
-            "description": "How long can you stay in Montenegro? 90 days in any 180 for EU, UK and US passports. Russian citizens need a visa from 1 November 2026. Enter your trips and see the last day you can stay.",
+            "title": "Montenegro Stay Calculator — 90/180, and 30 days on a UK, US or Schengen visa",
+            "description": "How long can you stay in Montenegro? 90 days in any 180 for EU, UK and US passports. Since 1 November 2026 Russian, Belarusian and Turkish citizens need a visa — or may enter for up to 30 days on a valid Schengen, UK, US or Irish visa. Enter your trips and see the last day you can stay.",
             "eyebrow": "Montenegro stay calculator",
             "h1": "How long can you stay in Montenegro?",
-            "lede": "Most visa-free passports may spend 90 days in any 180 in Montenegro. Since 1 November 2026 Russian citizens need a visa, and its own limit applies — enter it as your own rule.",
-            "presets": [("EU, UK, US and most visa-free passports: 90 days in any 180", {"allowance": 90, "window": 180})],
+            "lede": "Most visa-free passports may spend 90 days in any 180 in Montenegro. Since 1 November 2026 Russian, Belarusian and Turkish citizens need a visa — unless they hold a valid Schengen, UK, US or Irish visa or residence permit, which lets them in for up to 30 days.",
+            "presets": [
+                ("EU, UK, US and most visa-free passports: 90 days in any 180", {"allowance": 90, "window": 180}),
+                ("Russia, Belarus, Turkey on a Schengen, UK, US or Irish visa: 30 days per entry", {"perEntry": 30}),
+            ],
             "table": [("EU, Schengen states, UK, US and most other visa-free passports", "90 days in any 180"),
-                      ("Russia", "A visa from 1 November 2026: the days and entries printed on it")],
+                      ("Russia, Belarus, Turkey with a valid Schengen, UK, US or Irish visa or residence permit", "Up to 30 days per entry, and never past the day that visa ends"),
+                      ("Russia, Belarus, Turkey without one", "A Montenegrin visa since 1 November 2026: the days and entries printed on it")],
             "faq": [
-                ("Do Russians still enter without a visa?", "No. Montenegro ended visa-free entry for Russian citizens on 31 October 2026; from 1 November a visa is needed. The visa states how many days it allows — choose “My own rule” and enter them."),
-                ("Does leaving Montenegro reset the 90 days?", "No. On any day in Montenegro, the 180 days ending that day may hold at most 90 there, however many times you crossed the border."),
+                ("Can Russians enter Montenegro on a British visa?", "Yes. Since 1 November 2026 Russians need a visa for Montenegro, but a valid UK, US, Irish or Schengen visa — or a residence permit of one of those countries — lets them in without a Montenegrin one for up to 30 days. The stay may not outlast that visa: if it ends in 11 days, so does the stay. A single-entry Schengen visa that has already been used does not count. Check with the Montenegrin embassy before you go: the rule is new, and lists in circulation differ on Canada, Australia and Japan."),
+                ("Do Russians still enter without any visa?", "No. Montenegro ended visa-free entry for Russian, Belarusian and Turkish citizens on 31 October 2026. Without a UK, US, Irish or Schengen visa, a Montenegrin visa is needed; it states how many days it allows — choose “My own rule” and enter them."),
+                ("Does leaving Montenegro reset the days?", "The 90 in 180 is not reset: on any day in Montenegro, the 180 days ending that day may hold at most 90 there, however many times you crossed the border. The 30 days on another country's visa are counted from each entry."),
                 ("Do Schengen days count?", "No. Montenegro is not in the Schengen area and counts its own days."),
             ],
         },
         "ru": {
-            "title": "Сколько можно находиться в Черногории — калькулятор дней и визы для россиян с 1 ноября 2026",
-            "description": "Сколько можно быть в Черногории? Паспортам ЕС, Великобритании и США — 90 дней за любые 180. Россиянам с 1 ноября 2026 нужна виза. Введите поездки и узнайте, до какого числа можно остаться.",
+            "title": "Сколько можно находиться в Черногории — калькулятор дней, въезд по британской, американской и шенгенской визе",
+            "description": "Сколько можно быть в Черногории? Паспортам ЕС, Великобритании и США — 90 дней за любые 180. С 1 ноября 2026 россиянам, белорусам и гражданам Турции нужна виза — или можно въехать до 30 дней по действующей шенгенской, британской, американской или ирландской визе. Введите поездки и узнайте, до какого числа можно остаться.",
             "eyebrow": "Калькулятор дней в Черногории",
             "h1": "Сколько вы можете оставаться в Черногории?",
-            "lede": "Большинству безвизовых паспортов в Черногории можно провести 90 дней за любые 180. С 1 ноября 2026 года гражданам России нужна виза, и действует её срок — введите его как своё правило.",
-            "presets": [("ЕС, Великобритания, США и большинство безвизовых паспортов: 90 дней за любые 180", {"allowance": 90, "window": 180})],
+            "lede": "Большинству безвизовых паспортов в Черногории можно провести 90 дней за любые 180. С 1 ноября 2026 года гражданам России, Беларуси и Турции нужна виза — если только у них нет действующей шенгенской, британской, американской или ирландской визы или ВНЖ: по ним можно въехать до 30 дней.",
+            "presets": [
+                ("ЕС, Великобритания, США и большинство безвизовых паспортов: 90 дней за любые 180", {"allowance": 90, "window": 180}),
+                ("Россия, Беларусь, Турция по шенгенской, британской, американской или ирландской визе: 30 дней за въезд", {"perEntry": 30}),
+            ],
             "table": [("ЕС, страны Шенгена, Великобритания, США и большинство других безвизовых паспортов", "90 дней за любые 180"),
-                      ("Россия", "С 1 ноября 2026 — виза: сколько дней и въездов в ней указано")],
+                      ("Россия, Беларусь, Турция с действующей шенгенской, британской, американской или ирландской визой или ВНЖ", "До 30 дней за въезд и не дольше срока этой визы"),
+                      ("Россия, Беларусь, Турция без такой визы", "С 1 ноября 2026 — черногорская виза: сколько дней и въездов в ней указано")],
             "faq": [
-                ("Россияне ещё въезжают без визы?", "Нет. Черногория прекратила безвизовый въезд для граждан России 31 октября 2026 года, с 1 ноября нужна виза. В визе указано, сколько дней она даёт, — выберите «Своё правило» и введите их."),
-                ("Обнуляет ли выезд 90 дней?", "Нет. В любой день в Черногории из 180 дней, заканчивающихся этим днём, в Черногории может быть не больше 90, сколько бы раз вы ни пересекали границу."),
+                ("Можно ли россиянам въехать в Черногорию по британской визе?", "Да. С 1 ноября 2026 года россиянам нужна виза в Черногорию, но действующая британская, американская, ирландская или шенгенская виза — или ВНЖ одной из этих стран — позволяет въехать без черногорской визы на срок до 30 дней. Пребывание не может пережить саму визу: если она кончается через 11 дней, столько же можно и пробыть. Уже использованная однократная шенгенская виза не подходит. Перед поездкой уточните в посольстве Черногории: правило новое, и про Канаду, Австралию и Японию источники расходятся."),
+                ("Россияне ещё въезжают совсем без визы?", "Нет. Черногория прекратила безвизовый въезд для граждан России, Беларуси и Турции 31 октября 2026 года. Без британской, американской, ирландской или шенгенской визы нужна черногорская; в ней указано, сколько дней она даёт, — выберите «Своё правило» и введите их."),
+                ("Обнуляет ли выезд дни?", "90 из 180 — нет: в любой день в Черногории из 180 дней, заканчивающихся этим днём, в Черногории может быть не больше 90, сколько бы раз вы ни пересекали границу. 30 дней по визе другой страны считаются с каждого въезда."),
                 ("Считаются ли дни в Шенгене?", "Нет. Черногория не входит в Шенген и считает свои дни отдельно."),
             ],
         },
@@ -420,7 +432,7 @@ def page_html(page, lang):
       <article>{table}
 {faq}
 
-        <p class="meta">{esc(c["checked"].format(date=CHECKED[lang]))}</p>
+        <p class="meta">{esc(c["checked"].format(date=page.get("checked", CHECKED)[lang]))}</p>
       </article>
     </section>
 
