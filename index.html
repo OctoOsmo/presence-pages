@@ -5,129 +5,144 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Presence counts the days you spent in every country, from the photographs you already have. On your device, without an account.">
   <meta name="apple-itunes-app" content="app-id=6813907705">
-  <title>Presence</title>
+  <title data-ru="Presence">Presence</title>
   <link rel="stylesheet" href="./styles.css">
+  <script src="./lang.js"></script>
 </head>
 <body>
   <main class="shell">
     <nav aria-label="Primary navigation">
       <a class="brand" href="./">Presence</a>
       <div class="nav-links">
-        <a href="./schengen-calculator/">Schengen calculator</a>
+        <a href="./schengen-calculator/" data-only="en">Schengen calculator</a>
+        <a href="./ru/kalkulyator-shengena/" data-only="ru">Калькулятор Шенгена</a>
         <a href="./pro/">Pro</a>
-        <a href="./privacy/">Privacy</a>
-        <a href="./support/">Support</a>
+        <a href="./privacy/"><span data-only="en">Privacy</span><span data-only="ru">Конфиденциальность</span></a>
+        <a href="./support/"><span data-only="en">Support</span><span data-only="ru">Поддержка</span></a>
+        <span class="lang-switch" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="ru">RU</button></span>
       </div>
     </nav>
 
-    <header>
-      <p class="eyebrow">Presence for iPhone and iPad</p>
-      <h1>You already have the evidence.</h1>
-      <p class="lede">Every photograph you took abroad carries a date and a place. Presence reads them and gives you back the answer you cannot reconstruct from memory: how many days you spent in each country, and which days those were.</p>
-      <p class="store-note"><a class="button" href="https://apps.apple.com/app/id6813907705">Get it on the App Store</a></p>
-      <p class="store-note">Just need a quick count? <a href="./schengen-calculator/">Schengen 90/180</a> · <a href="./tax-residency-calculator/">183 days</a> · <a href="./georgia-stay-calculator/">Georgia</a> · <a href="./serbia-stay-calculator/">Serbia</a> · <a href="./turkey-stay-calculator/">Turkey</a> · <a href="./montenegro-stay-calculator/">Montenegro</a></p>
-    </header>
-
-    <section class="steps" aria-label="How Presence works">
-      <div class="step">
-        <p class="step-number">1</p>
-        <h2>It reads the library</h2>
-        <p>Dates and coordinates only, never the photographs themselves, and none of it leaves the device. A photo taken from an aeroplane window is recognised for what it is and left out.</p>
-      </div>
-      <div class="step">
-        <p class="step-number">2</p>
-        <h2>It builds the count</h2>
-        <p>Days become stays, stays become countries, and every day says how it is known: evidenced by a photograph, inferred between two, ambiguous, or entered by you.</p>
-      </div>
-      <div class="step">
-        <p class="step-number">3</p>
-        <h2>It watches the limits</h2>
-        <p>Add a passport, a visa, or a residence permit and the rule that goes with it starts counting — 90 in 180, a tax year, a permit's own window.</p>
-      </div>
-    </section>
-
-
-    <section class="gallery" aria-label="Screenshots">
-      <figure>
-        <img src="./shots/01-timeline.png" width="570" height="1238" loading="lazy"
-             alt="The timeline: the country you are in now, 23 Schengen days left, then every country by days spent, with a range where the photographs leave a gap.">
-        <figcaption>Every country, with the range the evidence actually supports.</figcaption>
-      </figure>
-      <figure>
-        <img src="./shots/02-country.png" width="570" height="1238" loading="lazy"
-             alt="A country screen: 316 to 330 days, broken into confirmed, inferred and uncertain, with the stays beneath.">
-        <figcaption>And where each of those days came from.</figcaption>
-      </figure>
-      <figure>
-        <img src="./shots/07-trips.png" width="570" height="1238" loading="lazy"
-             alt="The same days grouped as trips, each with its dates and how many countries it crossed.">
-        <figcaption>The same days read as journeys instead of totals.</figcaption>
-      </figure>
-    </section>
-
-    <section aria-label="What Presence does">
-      <article>
-        <h2>What you get</h2>
-        <div class="feature-grid">
-          <div class="feature">
-            <h3>A timeline you can argue with</h3>
-            <p>Uncertainty is shown rather than hidden. Where the photographs are thin, Presence says so, and you can correct it by hand.</p>
-          </div>
-          <div class="feature">
-            <h3>Today, not just yesterday</h3>
-            <p>Photographs describe the past. Turn on location recording and the current day is counted too — only the day and the country are kept.</p>
-          </div>
-          <div class="feature">
-            <h3>Your documents, read</h3>
-            <p>Photograph a passport or a visa and Presence reads the fields, keeps the expiry, and starts the rule. It is read on the device, and the document is kept only on your devices and in your own iCloud.</p>
-          </div>
-          <div class="feature">
-            <h3>No account, no server</h3>
-            <p>There is nothing to sign up for and no server of ours for your history to be sent to. What you enter reaches your other devices through your own iCloud, and you can export it yourself whenever you want it elsewhere.</p>
-          </div>
+    <div data-only="en">
+  
+      <header>
+        <p class="eyebrow">Presence for iPhone and iPad</p>
+        <h1>You already have the evidence.</h1>
+        <p class="lede">Every photograph you took abroad carries a date and a place. Presence reads them and gives you back the answer you cannot reconstruct from memory: how many days you spent in each country, and which days those were.</p>
+        <p class="store-note"><a class="button" href="https://apps.apple.com/app/id6813907705">Get it on the App Store</a></p>
+        <p class="store-note">Just need a quick count? <a href="./schengen-calculator/">Schengen 90/180</a> · <a href="./tax-residency-calculator/">183 days</a> · <a href="./georgia-stay-calculator/">Georgia</a> · <a href="./serbia-stay-calculator/">Serbia</a> · <a href="./turkey-stay-calculator/">Turkey</a> · <a href="./montenegro-stay-calculator/">Montenegro</a></p>
+      </header>
+  
+      <section class="steps" aria-label="How Presence works">
+        <div class="step">
+          <p class="step-number">1</p>
+          <h2>It reads the library</h2>
+          <p>Dates and coordinates only, never the photographs themselves, and none of it leaves the device. A photo taken from an aeroplane window is recognised for what it is and left out.</p>
         </div>
+        <div class="step">
+          <p class="step-number">2</p>
+          <h2>It builds the count</h2>
+          <p>Days become stays, stays become countries, and every day says how it is known: evidenced by a photograph, inferred between two, ambiguous, or entered by you.</p>
+        </div>
+        <div class="step">
+          <p class="step-number">3</p>
+          <h2>It watches the limits</h2>
+          <p>Add a passport, a visa, or a residence permit and the rule that goes with it starts counting — 90 in 180, a tax year, a permit's own window.</p>
+        </div>
+      </section>
+  
+  
+      <section class="gallery" aria-label="Screenshots">
+        <figure>
+          <img src="./shots/01-timeline.png" width="570" height="1238" loading="lazy"
+               alt="The timeline: the country you are in now, 23 Schengen days left, then every country by days spent, with a range where the photographs leave a gap.">
+          <figcaption>Every country, with the range the evidence actually supports.</figcaption>
+        </figure>
+        <figure>
+          <img src="./shots/02-country.png" width="570" height="1238" loading="lazy"
+               alt="A country screen: 316 to 330 days, broken into confirmed, inferred and uncertain, with the stays beneath.">
+          <figcaption>And where each of those days came from.</figcaption>
+        </figure>
+        <figure>
+          <img src="./shots/07-trips.png" width="570" height="1238" loading="lazy"
+               alt="The same days grouped as trips, each with its dates and how many countries it crossed.">
+          <figcaption>The same days read as journeys instead of totals.</figcaption>
+        </figure>
+      </section>
+  
+      <section aria-label="What Presence does">
+        <article>
+          <h2>What you get</h2>
+          <div class="feature-grid">
+            <div class="feature">
+              <h3>A timeline you can argue with</h3>
+              <p>Uncertainty is shown rather than hidden. Where the photographs are thin, Presence says so, and you can correct it by hand.</p>
+            </div>
+            <div class="feature">
+              <h3>Today, not just yesterday</h3>
+              <p>Photographs describe the past. Turn on location recording and the current day is counted too — only the day and the country are kept.</p>
+            </div>
+            <div class="feature">
+              <h3>Your documents, read</h3>
+              <p>Photograph a passport or a visa and Presence reads the fields, keeps the expiry, and starts the rule. It is read on the device, and the document is kept only on your devices and in your own iCloud.</p>
+            </div>
+            <div class="feature">
+              <h3>No account, no server</h3>
+              <p>There is nothing to sign up for and no server of ours for your history to be sent to. What you enter reaches your other devices through your own iCloud, and you can export it yourself whenever you want it elsewhere.</p>
+            </div>
+          </div>
+        </article>
+      </section>
+  
+      <section class="card-grid" aria-label="Information">
+        <a class="card" href="./pro/">
+          <h2>Presence Pro</h2>
+          <p>Reminders, rule widgets, PDF reports, and where you can go next. The history and the data stay free.</p>
+        </a>
+        <a class="card" href="./privacy/">
+          <h2>Privacy Policy</h2>
+          <p>What Presence reads, what it stores, and why none of it is sent to us.</p>
+        </a>
+        <a class="card" href="./support/">
+          <h2>Support</h2>
+          <p>Answers to common questions and a safe way to ask for help.</p>
+        </a>
+      </section>
+    </div>
+
+    <div data-only="ru" lang="ru">
+      <header>
+        <p class="eyebrow">Presence для iPhone и iPad</p>
+        <h1>Доказательства у вас уже есть.</h1>
+        <p class="lede">У каждой фотографии из поездки есть дата и место. Presence читает их и даёт ответ, который по памяти не восстановить: сколько дней вы провели в каждой стране и какие именно это были дни.</p>
+        <p class="store-note"><a class="button" href="https://apps.apple.com/app/id6813907705">Скачать в App Store</a></p>
+      </header>
+
+      <article id="ru">
+        
+        <p>Presence считает, сколько дней вы провели в каждой стране, по датам и координатам, которые уже есть в ваших фотографиях. Всё считается на устройстве: без аккаунта, без нашего сервера, без рекламы и аналитики. Документы и то, что вы вводите сами, синхронизируются между вашими устройствами только через ваш собственный iCloud.</p>
+        <div class="gallery">
+          <figure>
+            <img src="./shots/ru/01-timeline.png" width="570" height="1238" loading="lazy"
+                 alt="Таймлайн: страна, где вы сейчас, 23 шенгенских дня в запасе, ниже все страны по числу дней — с диапазоном там, где в фотографиях пробел.">
+            <figcaption>Каждая страна — с тем диапазоном, который действительно подтверждают фотографии.</figcaption>
+          </figure>
+          <figure>
+            <img src="./shots/ru/02-country.png" width="570" height="1238" loading="lazy"
+                 alt="Экран страны: от 316 до 330 дней, разбитых на подтверждённые, выведенные и неопределённые, ниже — периоды.">
+            <figcaption>И откуда взялся каждый из этих дней.</figcaption>
+          </figure>
+          <figure>
+            <img src="./shots/ru/07-trips.png" width="570" height="1238" loading="lazy"
+                 alt="Те же дни, сгруппированные в поездки: даты и сколько стран в каждой.">
+            <figcaption>Те же дни — как поездки, а не как итоги.</figcaption>
+          </figure>
+        </div>
+        <p>Дни складываются в поездки, поездки — в страны, и у каждого дня видно основание: подтверждён фотографией, выведен между двумя, неоднозначен или введён вами. Добавьте паспорт, визу или вид на жительство — и правило начнёт считать: 90 из 180, налоговый год, собственное окно разрешения.</p>
+        <p>Нужно быстро посчитать вручную? <a href="./ru/kalkulyator-shengena/">Шенген 90/180</a> · <a href="./ru/kalkulyator-183-dnej/">183 дня</a> · <a href="./ru/kalkulyator-dnej-gruziya/">Грузия</a> · <a href="./ru/kalkulyator-dnej-serbiya/">Сербия</a> · <a href="./ru/kalkulyator-dnej-turciya/">Турция</a> · <a href="./ru/kalkulyator-dnej-chernogoriya/">Черногория</a></p>
+        <p>Что входит в <a href="./pro/">Presence Pro</a>, что остаётся бесплатным и сколько это стоит — на отдельной странице. <a href="./privacy/">Политика конфиденциальности</a> и <a href="./support/">поддержка</a> — по-русски тоже.</p>
       </article>
-    </section>
-
-    <section class="card-grid" aria-label="Information">
-      <a class="card" href="./pro/">
-        <h2>Presence Pro</h2>
-        <p>Reminders, rule widgets, PDF reports, and where you can go next. The history and the data stay free.</p>
-      </a>
-      <a class="card" href="./privacy/">
-        <h2>Privacy Policy</h2>
-        <p>What Presence reads, what it stores, and why none of it is sent to us.</p>
-      </a>
-      <a class="card" href="./support/">
-        <h2>Support</h2>
-        <p>Answers to common questions and a safe way to ask for help.</p>
-      </a>
-    </section>
-
-    <article id="ru" lang="ru">
-      <h2>По-русски</h2>
-      <p>Presence считает, сколько дней вы провели в каждой стране, по датам и координатам, которые уже есть в ваших фотографиях. Всё считается на устройстве: без аккаунта, без нашего сервера, без рекламы и аналитики. Документы и то, что вы вводите сами, синхронизируются между вашими устройствами только через ваш собственный iCloud.</p>
-      <div class="gallery">
-        <figure>
-          <img src="./shots/ru/01-timeline.png" width="570" height="1238" loading="lazy"
-               alt="Таймлайн: страна, где вы сейчас, 23 шенгенских дня в запасе, ниже все страны по числу дней — с диапазоном там, где в фотографиях пробел.">
-          <figcaption>Каждая страна — с тем диапазоном, который действительно подтверждают фотографии.</figcaption>
-        </figure>
-        <figure>
-          <img src="./shots/ru/02-country.png" width="570" height="1238" loading="lazy"
-               alt="Экран страны: от 316 до 330 дней, разбитых на подтверждённые, выведенные и неопределённые, ниже — периоды.">
-          <figcaption>И откуда взялся каждый из этих дней.</figcaption>
-        </figure>
-        <figure>
-          <img src="./shots/ru/07-trips.png" width="570" height="1238" loading="lazy"
-               alt="Те же дни, сгруппированные в поездки: даты и сколько стран в каждой.">
-          <figcaption>Те же дни — как поездки, а не как итоги.</figcaption>
-        </figure>
-      </div>
-      <p>Дни складываются в поездки, поездки — в страны, и у каждого дня видно основание: подтверждён фотографией, выведен между двумя, неоднозначен или введён вами. Добавьте паспорт, визу или вид на жительство — и правило начнёт считать: 90 из 180, налоговый год, собственное окно разрешения.</p>
-      <p>Нужно быстро посчитать вручную? <a href="./ru/kalkulyator-shengena/">Шенген 90/180</a> · <a href="./ru/kalkulyator-183-dnej/">183 дня</a> · <a href="./ru/kalkulyator-dnej-gruziya/">Грузия</a> · <a href="./ru/kalkulyator-dnej-serbiya/">Сербия</a> · <a href="./ru/kalkulyator-dnej-turciya/">Турция</a> · <a href="./ru/kalkulyator-dnej-chernogoriya/">Черногория</a></p>
-      <p>Что входит в <a href="./pro/">Presence Pro</a>, что остаётся бесплатным и сколько это стоит — на отдельной странице. <a href="./privacy/">Политика конфиденциальности</a> и <a href="./support/">поддержка</a> — по-русски тоже.</p>
-    </article>
+    </div>
 
     <footer>© 2026 Presence · <a href="https://osmosoft.app/">osmosoft</a></footer>
   </main>

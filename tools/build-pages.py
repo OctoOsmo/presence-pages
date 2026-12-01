@@ -11,9 +11,18 @@ import html
 import json
 from pathlib import Path
 
-SITE = "https://octoosmo.github.io/presence-pages/"
+SITE = "https://presence.osmosoft.app/"
 ROOT = Path(__file__).resolve().parent.parent
 CHECKED = {"en": "5 November 2026", "ru": "5 ноября 2026"}
+
+
+def lang_switch(lang, other_href):
+    """EN | RU in the nav: this page's language marked, the other a link to the same page in it."""
+    def item(code):
+        if code == lang:
+            return f'<a href="./" aria-current="page">{code.upper()}</a>'
+        return f'<a href="{other_href}" hreflang="{code}" lang="{code}" data-set-lang="{code}">{code.upper()}</a>'
+    return f'<span class="lang-switch" role="group" aria-label="Language">{item("en")}{item("ru")}</span>'
 
 # MARK: - Words shared by every page
 
@@ -35,7 +44,6 @@ COMMON = {
         "shotsDir": "shots/",
         "checked": "Rules as checked on {date}. They change — the country's foreign ministry or embassy has the final word, and this page is a calculator, not legal advice.",
         "related": "Other calculators", "schengen": "Schengen 90/180",
-        "lang": "По-русски",
     },
     "ru": {
         "nav": "Навигация", "support": "Поддержка", "privacy": "Конфиденциальность",
@@ -54,7 +62,6 @@ COMMON = {
         "shotsDir": "shots/ru/",
         "checked": "Правила проверены {date}. Они меняются: последнее слово за МИД или посольством страны, а эта страница — калькулятор, а не юридическая консультация.",
         "related": "Другие калькуляторы", "schengen": "Шенген 90/180",
-        "lang": "English",
     },
 }
 
@@ -355,7 +362,7 @@ def page_html(page, lang):
 
     return f'''<!doctype html>
 <!-- Written by tools/build-pages.py; change it there. -->
-<html lang="{lang}">
+<html lang="{lang}" data-fixed>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -371,6 +378,7 @@ def page_html(page, lang):
   <meta property="og:type" content="website">
   <meta property="og:url" content="{url}">
   <link rel="stylesheet" href="{up}styles.css">
+  <script src="{up}lang.js"></script>
   <script src="{up}stay.js" defer></script>
   <script type="application/ld+json">
 {json.dumps(ld, ensure_ascii=False, indent=2)}
@@ -381,9 +389,9 @@ def page_html(page, lang):
     <nav aria-label="{c["nav"]}">
       <a class="brand" href="{up}">Presence</a>
       <div class="nav-links">
-        <a href="{up}{page["slug"][other]}" hreflang="{other}" lang="{other}">{c["lang"]}</a>
         <a href="{up}pro/">Pro</a>
         <a href="{up}support/">{c["support"]}</a>
+        {lang_switch(lang, up + page["slug"][other])}
       </div>
     </nav>
 

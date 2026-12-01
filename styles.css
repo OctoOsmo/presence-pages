@@ -663,3 +663,42 @@ input[type="date"]::-webkit-date-and-time-value {
     grid-template-columns: 1fr;
   }
 }
+
+/* Language switch. The pages written in both languages show one at a time (lang.js); the calculators are
+   one page per language, and their switch is a pair of links. */
+html.l-en [data-only="ru"],
+html.l-ru [data-only="en"] { display: none !important; }
+html:not(.l-en):not(.l-ru):not([data-fixed]) .lang-switch { display: none; }
+
+.nav-links { align-items: center; }
+
+.lang-switch {
+  display: inline-flex;
+  padding: 2px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font-size: 0.85rem;
+}
+
+.lang-switch button,
+.nav-links .lang-switch a {
+  padding: 2px 10px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.lang-switch [aria-pressed="true"],
+.nav-links .lang-switch [aria-current="page"] {
+  background: var(--accent);
+  color: #fff;
+}
+
+@media (prefers-color-scheme: dark) {
+  .lang-switch [aria-pressed="true"],
+  .nav-links .lang-switch [aria-current="page"] { color: #101513; }
+}
