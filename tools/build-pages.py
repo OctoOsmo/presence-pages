@@ -445,7 +445,7 @@ def page_html(page, lang):
       </article>
     </section>
 
-    <footer><a href="{up}">Presence</a> · <a href="{up}privacy/">{c["privacy"]}</a> · © 2026 Presence</footer>
+    <footer><a href="{up}">Presence</a> · <a href="{up}privacy/">{c["privacy"]}</a> · © 2026 Presence · <a href="https://osmosoft.app/">osmosoft</a></footer>
   </main>
 </body>
 </html>
